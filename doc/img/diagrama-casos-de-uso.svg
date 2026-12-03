@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="830" viewBox="0 0 1200 830" role="img" aria-label="Diagrama de casos de uso · portal acadêmico">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6" fill="none" stroke="#355849"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#203e34;font-size:14px}.title{font-size:27px;font-weight:bold}.head{font-size:16px;font-weight:bold}.small{font-size:12px}.line{stroke:#355849;stroke-width:1.5;fill:none}</style>
+<rect width="1200" height="830" fill="#f8f7f3"/>
+<text x="35" y="44" class="title">Diagrama de casos de uso · portal acadêmico</text>
+<rect x="265" y="85" width="665" height="660" rx="10" fill="white" stroke="#8c9c88"/>
+<text x="465" y="115" class="head">Sistema de Matrículas</text>
+<circle cx="115" cy="160" r="16" fill="none" stroke="#355849"/><path d="M115,176 V230 M85,196 H145 M115,230 L90,270 M115,230 L140,270" class="line"/>
+<text x="75" y="295" class="">Aluno</text>
+<circle cx="115" cy="405" r="16" fill="none" stroke="#355849"/><path d="M115,421 V475 M85,441 H145 M115,475 L90,515 M115,475 L140,515" class="line"/>
+<text x="75" y="540" class="">Professor</text>
+<circle cx="1050" cy="160" r="16" fill="none" stroke="#355849"/><path d="M1050,176 V230 M1020,196 H1080 M1050,230 L1025,270 M1050,230 L1075,270" class="line"/>
+<text x="1010" y="295" class="">Secretaria</text>
+<circle cx="1050" cy="525" r="16" fill="none" stroke="#355849"/><path d="M1050,541 V595 M1020,561 H1080 M1050,595 L1025,635 M1050,595 L1075,635" class="line"/>
+<text x="1010" y="660" class="">Cobranças</text>
+<ellipse cx="595" cy="160" rx="255" ry="29" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="595" y="165" text-anchor="middle">Autenticar com usuário e senha</text>
+<ellipse cx="595" cy="240" rx="255" ry="29" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="595" y="245" text-anchor="middle">Consultar currículo do semestre</text>
+<ellipse cx="595" cy="320" rx="255" ry="29" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="595" y="325" text-anchor="middle">Selecionar até 4 opções + 2 alternativas</text>
+<ellipse cx="595" cy="400" rx="255" ry="29" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="595" y="405" text-anchor="middle">Cancelar matrículas no período</text>
+<ellipse cx="595" cy="480" rx="255" ry="29" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="595" y="485" text-anchor="middle">Consultar alunos das próprias turmas</text>
+<ellipse cx="595" cy="560" rx="255" ry="29" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="595" y="565" text-anchor="middle">Manter cursos, disciplinas e usuários</text>
+<ellipse cx="595" cy="640" rx="255" ry="29" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="595" y="645" text-anchor="middle">Publicar currículo e encerrar período</text>
+<ellipse cx="595" cy="710" rx="255" ry="29" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="595" y="715" text-anchor="middle">Notificar cobrança (simulador local)</text>
+<polyline points="145,196 340,160" class="line"  />
+<polyline points="145,205 340,240" class="line"  />
+<polyline points="145,213 340,320" class="line"  />
+<polyline points="145,220 340,400" class="line"  />
+<polyline points="145,441 245,441 245,160 340,160" class="line"  />
+<polyline points="145,450 340,480" class="line"  />
+<polyline points="1020,196 850,160" class="line"  />
+<polyline points="1020,208 950,208 950,560 850,560" class="line"  />
+<polyline points="1020,220 970,220 970,640 850,640" class="line"  />
+<polyline points="1020,561 990,561 990,710 850,710" class="line"  />
+<text x="280" y="785" class="small">Pré-condição: todas as operações acadêmicas exigem autenticação e permissão do perfil.</text>
+<text x="280" y="807" class="small">Matrícula, cancelamento e encerramento incluem a atualização da cobrança persistida.</text>
+</svg>

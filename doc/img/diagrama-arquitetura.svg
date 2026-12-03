@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1170" height="850" viewBox="0 0 1170 850" role="img" aria-label="Diagrama de arquitetura · aplicação em camadas">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6" fill="none" stroke="#355849"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#203e34;font-size:14px}.title{font-size:27px;font-weight:bold}.head{font-size:16px;font-weight:bold}.small{font-size:12px}.line{stroke:#355849;stroke-width:1.5;fill:none}</style>
+<rect width="1170" height="850" fill="#f8f7f3"/>
+<text x="35" y="44" class="title">Diagrama de arquitetura · aplicação em camadas</text>
+<rect x="60" y="100" width="1050" height="92" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M60,136 H1110" class="line"/>
+<text x="72" y="124" class="head">Apresentação · React + TypeScript + Vite</text>
+<text x="72" y="160" class="small">App: sessão e navegação por perfil; api.ts: requisições HTTP e token CSRF</text>
+<text x="72" y="182" class="small">Aluno · Professor · Secretaria · Cadastros | CSS baseado no protótipo</text>
+<polyline points="585,205 585,270" class="line"  marker-end="url(#arrow)"/>
+<text x="600" y="238" class="small">HTTP /api · JSON · cookie de sessão + CSRF</text>
+<rect x="60" y="270" width="1050" height="92" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M60,306 H1110" class="line"/>
+<text x="72" y="294" class="head">API · Spring Boot 4.0.8 / Java 25</text>
+<text x="72" y="330" class="small">SegurancaConfig: login, BCrypt, sessão, CSRF e autorização de rotas</text>
+<text x="72" y="352" class="small">PortalController: DTOs validados | ErrosController: respostas de erro consistentes</text>
+<polyline points="585,375 585,430" class="line"  marker-end="url(#arrow)"/>
+<text x="600" y="406" class="small">chama os serviços</text>
+<rect x="60" y="430" width="1050" height="92" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M60,466 H1110" class="line"/>
+<text x="72" y="454" class="head">Regras de negócio</text>
+<text x="72" y="490" class="small">CadastroService: cadastros e vínculos | MatriculaService: currículo, período, limites e encerramento</text>
+<text x="72" y="512" class="small">CobrancaService: registro no simulador local | agendamento: encerra períodos vencidos a cada minuto</text>
+<polyline points="585,535 585,590" class="line"  marker-end="url(#arrow)"/>
+<text x="600" y="567" class="small">salva / consulta</text>
+<rect x="60" y="590" width="1050" height="92" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M60,626 H1110" class="line"/>
+<text x="72" y="614" class="head">Persistência · Spring Data MongoDB</text>
+<text x="72" y="650" class="small">UsuarioRepository · CursoRepository · DisciplinaRepository · SemestreRepository</text>
+<text x="72" y="672" class="small">Coleções: usuarios, cursos, disciplinas, semestres. Matrículas e notificações ficam embutidas no semestre.</text>
+<polyline points="585,695 585,750" class="line"  marker-end="url(#arrow)"/>
+<text x="600" y="727" class="small">driver MongoDB / TLS no Atlas</text>
+<rect x="325" y="750" width="520" height="48" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M325,786 H845" class="line"/>
+<text x="337" y="774" class="head">MongoDB Atlas (ou MongoDB local no desenvolvimento)</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="770" viewBox="0 0 1230 770" role="img" aria-label="Diagrama de sequência · confirmar matrícula">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6" fill="none" stroke="#355849"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#203e34;font-size:14px}.title{font-size:27px;font-weight:bold}.head{font-size:16px;font-weight:bold}.small{font-size:12px}.line{stroke:#355849;stroke-width:1.5;fill:none}</style>
+<rect width="1230" height="770" fill="#f8f7f3"/>
+<text x="35" y="44" class="title">Diagrama de sequência · confirmar matrícula</text>
+<rect x="7" y="90" width="166" height="45" fill="white" stroke="#8c9c88"/>
+<text x="90" y="117" text-anchor="middle" class="small">Aluno / React</text>
+<polyline points="90,135 90,690" class="line" stroke-dasharray="6 4" />
+<rect x="257" y="90" width="166" height="45" fill="white" stroke="#8c9c88"/>
+<text x="340" y="117" text-anchor="middle" class="small">PortalController</text>
+<polyline points="340,135 340,690" class="line" stroke-dasharray="6 4" />
+<rect x="507" y="90" width="166" height="45" fill="white" stroke="#8c9c88"/>
+<text x="590" y="117" text-anchor="middle" class="small">MatriculaService</text>
+<polyline points="590,135 590,690" class="line" stroke-dasharray="6 4" />
+<rect x="757" y="90" width="166" height="45" fill="white" stroke="#8c9c88"/>
+<text x="840" y="117" text-anchor="middle" class="small">CobrancaService</text>
+<polyline points="840,135 840,690" class="line" stroke-dasharray="6 4" />
+<rect x="1007" y="90" width="166" height="45" fill="white" stroke="#8c9c88"/>
+<text x="1090" y="117" text-anchor="middle" class="small">SemestreRepository</text>
+<polyline points="1090,135 1090,690" class="line" stroke-dasharray="6 4" />
+<polyline points="90,185 340,185" class="line"  marker-end="url(#arrow)"/>
+<text x="100" y="175" class="small">PUT /aluno/semestres/{id}/matriculas</text>
+<polyline points="340,245 590,245" class="line"  marker-end="url(#arrow)"/>
+<text x="350" y="235" class="small">matricular(id, aluno autenticado, seleção)</text>
+<polyline points="590,305 1090,305" class="line"  marker-end="url(#arrow)"/>
+<text x="600" y="295" class="small">findById(id)</text>
+<polyline points="1090,355 590,355" class="line" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="600" y="345" class="small">semestre + versão</text>
+<polyline points="590,465 840,465" class="line"  marker-end="url(#arrow)"/>
+<text x="600" y="455" class="small">notificar(semestre, aluno, motivo)</text>
+<polyline points="840,515 590,515" class="line" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="600" y="505" class="small">notificação adicionada ao documento</text>
+<polyline points="590,565 1090,565" class="line"  marker-end="url(#arrow)"/>
+<text x="600" y="555" class="small">save(semestre) com @Version</text>
+<polyline points="1090,610 590,610" class="line" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="600" y="600" class="small">documento atualizado ou conflito 409</text>
+<polyline points="590,650 340,650" class="line" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="350" y="640" class="small">resultado</text>
+<polyline points="340,690 90,690" class="line" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="100" y="680" class="small">JSON da matrícula do aluno</text>
+<rect x="495" y="380" width="670" height="48" rx="4" fill="#edf1e6" stroke="#8c9c88"/>
+<text x="510" y="401" class="small">Valida período, curso, currículo, duplicatas, limite 4 + 2 e 60 vagas.</text>
+<text x="510" y="419" class="small">Matrículas e cobranças são gravadas juntas em uma operação atômica.</text>
+</svg>

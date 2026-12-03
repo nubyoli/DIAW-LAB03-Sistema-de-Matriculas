@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+node_modules/
+target/
+dist/
+tmp/
+*.log
+test-results/
+playwright-report/
+.DS_Store
+
+# Configurações locais e caches de ferramentas
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+Thumbs.db

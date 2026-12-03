@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1060" viewBox="0 0 1260 1060" role="img" aria-label="Diagrama de classes · modelo implementado">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6" fill="none" stroke="#355849"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#203e34;font-size:14px}.title{font-size:27px;font-weight:bold}.head{font-size:16px;font-weight:bold}.small{font-size:12px}.line{stroke:#355849;stroke-width:1.5;fill:none}</style>
+<rect width="1260" height="1060" fill="#f8f7f3"/>
+<text x="35" y="44" class="title">Diagrama de classes · modelo implementado</text>
+<rect x="40" y="90" width="330" height="136" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M40,126 H370" class="line"/>
+<text x="52" y="114" class="head">Usuario</text>
+<text x="52" y="150" class="small">id: String</text>
+<text x="52" y="172" class="small">nome, login, senha: String</text>
+<text x="52" y="194" class="small">perfil: ALUNO | PROFESSOR | SECRETARIA</text>
+<text x="52" y="216" class="small">identificacao, cursoId, departamento: String</text>
+<rect x="465" y="90" width="300" height="92" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M465,126 H765" class="line"/>
+<text x="477" y="114" class="head">Curso</text>
+<text x="477" y="150" class="small">id, nome: String</text>
+<text x="477" y="172" class="small">creditos: int</text>
+<rect x="865" y="90" width="345" height="114" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M865,126 H1210" class="line"/>
+<text x="877" y="114" class="head">Disciplina</text>
+<text x="877" y="150" class="small">id, codigo, nome: String</text>
+<text x="877" y="172" class="small">creditos: int</text>
+<text x="877" y="194" class="small">cursoId, professorId: String</text>
+<polyline points="370,166 465,166" class="line"  marker-end="url(#arrow)"/>
+<text x="385" y="152" class="small">0..* → 1</text>
+<polyline points="865,166 765,166" class="line"  marker-end="url(#arrow)"/>
+<text x="784" y="152" class="small">0..* → 1</text>
+<polyline points="205,90 205,70 1035,70 1035,90" class="line"  marker-end="url(#arrow)"/>
+<text x="475" y="64" class="small">1 professor → 0..* disciplinas</text>
+<rect x="40" y="370" width="340" height="158" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M40,406 H380" class="line"/>
+<text x="52" y="394" class="head">Semestre</text>
+<text x="52" y="430" class="small">id, nome: String; versao: Long</text>
+<text x="52" y="452" class="small">inicio, fim: LocalDate; encerrado: boolean</text>
+<text x="52" y="474" class="small">disciplinaIds, canceladas: List&lt;String&gt;</text>
+<text x="52" y="496" class="small">matriculas: List&lt;Matricula&gt;</text>
+<text x="52" y="518" class="small">notificacoes: List&lt;NotificacaoCobranca&gt;</text>
+<rect x="470" y="370" width="310" height="136" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M470,406 H780" class="line"/>
+<text x="482" y="394" class="head">Matricula</text>
+<text x="482" y="430" class="small">alunoId, disciplinaId: String</text>
+<text x="482" y="452" class="small">tipo: OBRIGATORIA | ALTERNATIVA</text>
+<text x="482" y="474" class="small">situacao: CONFIRMADA | RESERVA</text>
+<text x="482" y="496" class="small">ou CANCELADA</text>
+<rect x="870" y="370" width="340" height="114" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M870,406 H1210" class="line"/>
+<text x="882" y="394" class="head">NotificacaoCobranca</text>
+<text x="882" y="430" class="small">id, alunoId, motivo, destino: String</text>
+<text x="882" y="452" class="small">criadaEm: Instant</text>
+<text x="882" y="474" class="small">disciplinas: List&lt;String&gt;</text>
+<polyline points="380,435 470,435" class="line"  />
+<text x="390" y="420" class="small">1 ◆ 0..*</text>
+<polyline points="210,528 210,575 1040,575 1040,484" class="line"  />
+<text x="460" y="566" class="small">1 ◆ 0..* notificações embutidas</text>
+<polyline points="625,370 625,290 220,290 220,225" class="line"  marker-end="url(#arrow)"/>
+<text x="330" y="280" class="small">0..* → 1 aluno</text>
+<polyline points="780,418 820,418 820,270 1035,270 1035,204" class="line"  marker-end="url(#arrow)"/>
+<text x="835" y="263" class="small">0..* → 1 disciplina</text>
+<polyline points="75,370 75,320 1175,320 1175,204" class="line"  marker-end="url(#arrow)"/>
+<text x="90" y="312" class="small">0..* semestres ↔ 1..* disciplinas (IDs)</text>
+<rect x="40" y="650" width="350" height="174" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M40,686 H390" class="line"/>
+<text x="52" y="674" class="head">CadastroService</text>
+<path d="M40,698 H390" class="line"/>
+<text x="52" y="722" class="small">+ salvarUsuario(id, input): Usuario</text>
+<text x="52" y="744" class="small">+ salvarCurso(id, input): Curso</text>
+<text x="52" y="766" class="small">+ salvarDisciplina(id, input): Disciplina</text>
+<text x="52" y="788" class="small">+ excluirUsuario / Curso / Disciplina(id)</text>
+<text x="52" y="810" class="small">+ usuario / curso / disciplina(id)</text>
+<rect x="455" y="650" width="355" height="174" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M455,686 H810" class="line"/>
+<text x="467" y="674" class="head">MatriculaService</text>
+<path d="M455,698 H810" class="line"/>
+<text x="467" y="722" class="small">+ salvarSemestre(id, input): Semestre</text>
+<text x="467" y="744" class="small">+ matricular(id, aluno, selecao): Semestre</text>
+<text x="467" y="766" class="small">+ encerrar(id): Semestre</text>
+<text x="467" y="788" class="small">+ encerrarVencidos(): void</text>
+<text x="467" y="810" class="small">+ aberto / inscritos / confirmados(...)</text>
+<rect x="875" y="650" width="335" height="86" rx="5" fill="white" stroke="#8c9c88"/>
+<path d="M875,686 H1210" class="line"/>
+<text x="887" y="674" class="head">CobrancaService</text>
+<path d="M875,698 H1210" class="line"/>
+<text x="887" y="722" class="small">+ notificar(semestre, alunoId, motivo)</text>
+<polyline points="455,710 390,710" class="line" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="413" y="699" class="small">usa</text>
+<polyline points="810,710 875,710" class="line" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="827" y="699" class="small">usa</text>
+<text x="40" y="940" class="small">Persistência: UsuarioRepository, CursoRepository, DisciplinaRepository e SemestreRepository estendem MongoRepository.</text>
+<text x="40" y="967" class="small">◆ = composição no documento MongoDB. Relações entre documentos são referências por ID, sem herança artificial.</text>
+<text x="40" y="994" class="small">Senha é armazenada como hash BCrypt. @Version no semestre protege a atualização conjunta de vagas, matrículas e cobranças.</text>
+</svg>
